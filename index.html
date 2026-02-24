@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>常磐線 在線（配線略図風デフォルメ）</title>
+<style>
+  body{font-family: system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;margin:0;background:#f7f7f7;}
+  header{position:sticky;top:0;background:#fff;padding:10px 12px;border-bottom:1px solid #e5e5e5;z-index:10}
+  header .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  header .title{font-weight:900}
+  input{padding:8px 10px;border:1px solid #ddd;border-radius:10px;width:min(980px,92vw)}
+  button{padding:8px 12px;border:0;border-radius:10px;background:#00b261;color:#fff;font-weight:900}
+  #status{white-space:pre-wrap;font-size:12px;color:#333;margin-top:6px}
+  #wrap{overflow:auto;padding:12px}
+  #diagram{background:#fff;border:1px solid #ddd;border-radius:14px;display:block}
+  .trainbox{pointer-events:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="row"><div class="title" id="title">常磐線（配線略図風デフォルメ）</div></div>
+  <div class="row">
+    <input id="apiUrl"/>
+    <button id="saveBtn">URL保存</button>
+  </div>
+  <div id="status"></div>
+</header>
+
+<div id="wrap">
+  <svg id="diagram" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

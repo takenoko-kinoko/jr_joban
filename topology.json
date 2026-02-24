@@ -1,0 +1,237 @@
+{
+  "railway": "odpt.Railway:JR-East.Joban",
+  "lineName": "JR東日本 常磐線（上野〜羽鳥）",
+  "lineColor": "#00b261",
+  "apiUrlDefault": "https://api-challenge.odpt.org/api/v4/odpt:Train?odpt:operator=odpt.Operator:JR-East&acl:consumerKey=jvkn7pujq6f2y0yyjvd4e2xbhbdbu3z9ccz5p3zbdhxb5v3gsam4jdyykf1o76mv",
+  "stations": [
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Ueno",
+      "name": "上野"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Uguisudani",
+      "name": "鶯谷"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Nippori",
+      "name": "日暮里"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Mikawashima",
+      "name": "三河島"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.MinamiSenju",
+      "name": "南千住"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.KitaSenju",
+      "name": "北千住"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Ayase",
+      "name": "綾瀬"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Kameari",
+      "name": "亀有"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Kanamachi",
+      "name": "金町"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Matsudo",
+      "name": "松戸"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.KitaMatsudo",
+      "name": "北松戸"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Mabashi",
+      "name": "馬橋"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.ShinMatsudo",
+      "name": "新松戸"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.KitaKogane",
+      "name": "北小金"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.MinamiKashiwa",
+      "name": "南柏"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Kashiwa",
+      "name": "柏"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.KitaKashiwa",
+      "name": "北柏"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Abiko",
+      "name": "我孫子"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Tennodai",
+      "name": "天王台"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Toride",
+      "name": "取手"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Fujishiro",
+      "name": "藤代"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Ryugasakishi",
+      "name": "龍ケ崎市"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Ushiku",
+      "name": "牛久"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Hitachinoushiku",
+      "name": "ひたち野うしく"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Arakawaoki",
+      "name": "荒川沖"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Tsuchiura",
+      "name": "土浦"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Kandatsu",
+      "name": "神立"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Takahama",
+      "name": "高浜"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Ishioka",
+      "name": "石岡"
+    },
+    {
+      "odpt": "odpt.Station:JR-East.Joban.Hatori",
+      "name": "羽鳥"
+    }
+  ],
+  "bands": [
+    {
+      "id": "b1",
+      "title": "",
+      "from": "上野",
+      "to": "南千住",
+      "stations": [
+        "上野",
+        "鶯谷",
+        "日暮里",
+        "三河島",
+        "南千住"
+      ],
+      "complex": "ueno_area"
+    },
+    {
+      "id": "b2",
+      "title": "東京メトロ千代田線 北千住方 / 総武本線 新小岩信号場方 など",
+      "from": "北千住",
+      "to": "金町",
+      "stations": [
+        "北千住",
+        "綾瀬",
+        "亀有",
+        "金町"
+      ],
+      "complex": "kitasenju_area"
+    },
+    {
+      "id": "b3",
+      "title": "流鉄流山線 馬橋駅方 / 松戸車両センター",
+      "from": "松戸",
+      "to": "馬橋",
+      "stations": [
+        "松戸",
+        "北松戸",
+        "馬橋"
+      ],
+      "complex": "matsudo_yard"
+    },
+    {
+      "id": "b4",
+      "title": "成田線 東我孫子方 / 松戸車両センター 我孫子派出所",
+      "from": "新松戸",
+      "to": "天王台",
+      "stations": [
+        "新松戸",
+        "北小金",
+        "南柏",
+        "柏",
+        "北柏",
+        "我孫子",
+        "天王台"
+      ],
+      "complex": "abiko_jct"
+    },
+    {
+      "id": "b5",
+      "title": "",
+      "from": "取手",
+      "to": "ひたち野うしく",
+      "stations": [
+        "取手",
+        "藤代",
+        "龍ケ崎市",
+        "牛久",
+        "ひたち野うしく"
+      ],
+      "complex": "toride"
+    },
+    {
+      "id": "b6",
+      "title": "",
+      "from": "荒川沖",
+      "to": "神立",
+      "stations": [
+        "荒川沖",
+        "土浦",
+        "神立"
+      ],
+      "complex": "tsuchiura"
+    },
+    {
+      "id": "b7",
+      "title": "水戸線 友部方 / 常磐線内原方（参考：配線略図）",
+      "from": "高浜",
+      "to": "羽鳥",
+      "stations": [
+        "高浜",
+        "石岡",
+        "羽鳥"
+      ],
+      "complex": "south"
+    }
+  ],
+  "geom": {
+    "left": 80,
+    "rightPad": 140,
+    "dx": 170,
+    "bandHeight": 250,
+    "trackGap": 40,
+    "trackWidth": 4,
+    "switchLen": 70,
+    "platW": 92,
+    "platH": 22,
+    "labelYOffset": 105,
+    "subLabelYOffset": 78,
+    "dashSep": true
+  }
+}
